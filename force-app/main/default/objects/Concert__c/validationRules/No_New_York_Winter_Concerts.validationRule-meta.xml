@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_New_York_Winter_Concerts</fullName>
+    <active>true</active>
+    <description>Prevents saving a Concert record when City is New York and the Concert Date falls in December, January, or February.</description>
+    <errorConditionFormula>ISPICKVAL(City__c, &quot;New York&quot;) &amp;&amp;
+(MONTH(Concert_Date__c) = 12 ||
+ MONTH(Concert_Date__c) = 1  ||
+ MONTH(Concert_Date__c) = 2)</errorConditionFormula>
+    <errorMessage>Concerts cannot be scheduled at the New York venue during December, January, or February due to winter closure.</errorMessage>
+</ValidationRule>

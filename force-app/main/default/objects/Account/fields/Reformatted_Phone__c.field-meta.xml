@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reformatted_Phone__c</fullName>
+    <description>Stores the formatted phone number according to international standards. Populated by AccountPhoneFormatter class...</description>
+    <externalId>false</externalId>
+    <label>Reformatted Phone</label>
+    <length>50</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
